@@ -1,0 +1,35 @@
+name: Bug report
+description: Report something that went wrong in Waybraid or Waybraid Wallet.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Before submitting, remove account addresses, credentials, and personal information. Send security concerns privately to wallet@waybraid.com."
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - Waybraid website
+        - Waybraid Wallet for Chrome
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened?
+      description: Include the steps to reproduce the issue and what you expected to happen.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Versions
+      description: Add your browser and wallet versions if you know them.
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or additional details
+      description: Remove any private information before attaching files.
